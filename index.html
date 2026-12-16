@@ -1,0 +1,1002 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vicky &amp; Gastón · 13 de Marzo 2027 · Mendoza</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#4A5548',
+        'on-primary': '#FAF9F6',
+        'secondary': '#6B7A62',
+        'on-secondary': '#FEFDFC',
+        'eucalyptus': '#4A5548',
+        'on-eucalyptus': '#FAF9F6',
+        'sage': '#6B7A62',
+        'sage-soft': '#96A692',
+        'gold': '#A68B56',
+        'gold-ink': '#725B2B',
+        'champagne': '#C5A87E',
+        'ivory': '#FAF9F6',
+        'linen': '#F3F0E8',
+        'surface': '#FAF9F6',
+        'on-surface': '#3D3D3D',
+        'surface-container': '#F3F0E8',
+        'on-surface-variant': '#464745',
+        'card': '#FFFFFF',
+        'on-card': '#3D3D3D',
+        'ink': '#3D3D3D',
+        'ink-muted': '#5C5F59',
+        'outline': '#C4C8C0',
+        'outline-gold': '#D8C7A8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#3F4A3D',
+        'on-success': '#FAF9F6',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-y': '56px',
+        'page-x': '20px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        'headline': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        'quote': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        'title': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '2px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'quote-lg': ['22px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'title-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-eyebrow': ['12px', { lineHeight: '18px', letterSpacing: '2px', fontWeight: '600' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '1.6px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '1px', fontWeight: '400' }],
+        'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0.4px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '450ms',
+        'botanical-sway': '7000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'botanical-sway': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'botanical-sway': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lato:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @keyframes botanical-breathe {
+      0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 0.72;
+      }
+      50% {
+        transform: translateY(-3px) rotate(1deg);
+        opacity: 0.92;
+      }
+    }
+    .botanical-accent-sway {
+      animation: botanical-breathe 7s ease-in-out infinite;
+    }
+    /* Ajuste fino de altura visual para que el espacio arriba y abajo del número sea idéntico */
+    #cd-days {
+      line-height: 0.72;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    /* --- MONOGRAMA ANIMADO (PANTALLA DE INICIO) --- */
+    .monograma-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      max-width: 340px;
+      margin: 0 auto;
+      background: transparent;
+    }
+    .monograma-svg {
+      width: 100%;
+      height: auto;
+      overflow: visible;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: #4A5548;
+    }
+    .texto-arco {
+      font-size: 16.5px;
+      font-weight: 500;
+      letter-spacing: 5.5px;
+      fill: #725B2B;
+      text-transform: uppercase;
+    }
+    .iniciales {
+      font-size: 86px;
+      font-weight: 400;
+      fill: #4A5548;
+    }
+    .anim-fade {
+      opacity: 0;
+      transform: translateY(6px);
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: fadeSuave 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .anim-arco-sup {
+      animation-delay: 0.15s;
+    }
+    .anim-iniciales {
+      animation-delay: 0.35s;
+    }
+    .anim-puntos {
+      animation-delay: 0.5s;
+    }
+    .anim-arco-inf {
+      animation-delay: 0.65s;
+    }
+    .linea-diagonal {
+      stroke: #A68B56;
+      stroke-width: 1.2;
+      stroke-linecap: round;
+      stroke-dasharray: 30;
+      stroke-dashoffset: 30;
+      animation: trazarLinea 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards;
+    }
+    @keyframes fadeSuave {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    @keyframes trazarLinea {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+    /* --- MONOGRAMA ESTÁTICO (SECCIÓN 01 DE LA INVITACIÓN GENERAL) --- */
+    .monograma-estatico-svg {
+      width: 100%;
+      height: auto;
+      overflow: visible;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .iniciales-hero {
+      font-size: 84px;
+      font-weight: 400;
+      fill: #4A5548;
+    }
+    .ampersand-hero {
+      font-size: 46px;
+      font-style: italic;
+      font-weight: 400;
+      fill: #A68B56;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .botanical-accent-sway,
+      .anim-fade,
+      .linea-diagonal {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-ivory text-ink font-body text-[15px] leading-[23px] antialiased selection:bg-linen selection:text-eucalyptus overflow-hidden">
+  <!-- ===================================================================== -->
+  <!-- AUDIO LOCAL DE FONDO                                                  -->
+  <!-- Cambiá el valor de `src` si el archivo MP3 tiene otro nombre en tu     -->
+  <!-- misma carpeta (por ejemplo: src="./mi-cancion.mp3").                  -->
+  <!-- ===================================================================== -->
+  <audio id="bg-music" src="./dance-with-me.mp3" loop preload="auto"></audio>
+  <!-- ===================================================================== -->
+  <!-- PANTALLA DE INICIO · MONOGRAMA ANIMADO V&G + BOTÓN INGRESAR         -->
+  <!-- ===================================================================== -->
+  <div id="portada-ingreso-animado" class="fixed inset-0 z-[9999] bg-[#F7F6F1] flex flex-col items-center justify-center px-6 py-10 overflow-hidden select-none transition-all duration-700 ease-in-out" role="dialog" aria-modal="true" aria-label="Bienvenida a la invitación de Vicky y Gastón">
+    <div class="relative z-10 flex flex-col items-center text-center max-w-md mx-auto">
+      <div class="monograma-container">
+        <svg class="monograma-svg" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Monograma animado Vicky &amp; Gastón · 13 de Marzo de 2027">
+          <defs>
+            <path id="arco-superior-intro" d="M 42,150 A 108,108 0 1,1 258,150"></path>
+            <path id="arco-inferior-intro" d="M 34,150 A 116,116 0 1,0 266,150"></path>
+          </defs>
+          <text class="texto-arco anim-fade anim-arco-sup">
+            <textPath href="#arco-superior-intro" startOffset="50%" text-anchor="middle">
+              VICKY &amp; GASTÓN
+            </textPath>
+          </text>
+          <g class="anim-fade anim-puntos">
+            <circle cx="48" cy="150" r="3" fill="#A68B56"></circle>
+            <circle cx="252" cy="150" r="3" fill="#A68B56"></circle>
+          </g>
+          <g class="anim-fade anim-iniciales">
+            <text x="102" y="177" class="iniciales" text-anchor="middle">V</text>
+            <text x="198" y="177" class="iniciales" text-anchor="middle">G</text>
+          </g>
+          <line class="linea-diagonal" x1="143" y1="162" x2="157" y2="138"></line>
+          <text class="texto-arco anim-fade anim-arco-inf">
+            <textPath href="#arco-inferior-intro" startOffset="50%" text-anchor="middle">
+              13 DE MARZO DE 2027
+            </textPath>
+          </text>
+        </svg>
+      </div>
+      <button id="btn-ingresar-invitacion" type="button" class="mt-7 min-h-[46px] bg-[#6D7F68] hover:bg-[#5B6C56] active:scale-[0.99] text-[#FAF9F6] font-label text-label-lg uppercase px-10 py-3.5 rounded-none shadow-sm transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-gold focus-visible:outline-offset-4">
+        INGRESAR
+      </button>
+    </div>
+  </div>
+  <!-- Contenedor raíz con overflow-x-hidden para evitar desbordes en móvil y escritorio -->
+  <div class="min-h-[884px] w-full overflow-x-hidden relative flex flex-col">
+    <!-- ===================================================================== -->
+    <!-- REPRODUCTOR FLOTANTE RETRÁCTIL DE AUDIO LOCAL (ABAIJO A LA DERECHA)  -->
+    <!-- ===================================================================== -->
+    <aside aria-label="Reproductor de música de fondo" class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 flex flex-col items-end">
+      <div id="local-audio-player" class="bg-card text-ink border border-outline-gold shadow-md transition-all duration-300 ease-out max-w-[calc(100vw-2rem)]">
+        <!-- Vista expandida inicial al ingresar -->
+        <div id="audio-expanded-view" class="flex items-center gap-3 px-3.5 py-2.5">
+          <button id="audio-play-pause-expanded" type="button" aria-label="Pausar o reproducir música" class="w-10 h-10 shrink-0 inline-flex items-center justify-center rounded-full bg-primary text-on-primary hover:bg-secondary transition-colors duration-state-change cursor-pointer focus-visible:outline-2 focus-visible:outline-gold focus-visible:outline-offset-2">
+            <span id="audio-icon-expanded" class="material-symbols-outlined text-[20px]" aria-hidden="true">pause</span>
+          </button>
+          <button id="audio-info-toggle" type="button" class="flex flex-col text-left min-w-0 cursor-pointer focus:outline-none" title="Tocar para retraer o expandir">
+            <span class="font-label text-label-sm uppercase text-gold-ink tracking-[1.2px]">Música de fondo</span>
+            <span class="font-body text-[15px] leading-[20px] font-semibold text-ink truncate">Dance With Me · Bruno Mars</span>
+          </button>
+          <button id="audio-collapse-btn" type="button" aria-label="Contraer reproductor" class="w-8 h-8 shrink-0 inline-flex items-center justify-center text-ink-muted hover:text-eucalyptus transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+          </button>
+        </div>
+        <!-- Vista retraída discreta (botón circular/pastilla) -->
+        <div id="audio-compact-view" class="hidden flex items-center gap-1 p-1.5">
+          <button id="audio-play-pause-compact" type="button" aria-label="Reproducir o pausar Dance With Me de Bruno Mars" class="w-10 h-10 inline-flex items-center justify-center rounded-full bg-primary text-on-primary hover:bg-secondary transition-colors duration-state-change cursor-pointer focus-visible:outline-2 focus-visible:outline-gold focus-visible:outline-offset-2">
+            <span id="audio-icon-compact" class="material-symbols-outlined text-[20px] botanical-accent-sway" aria-hidden="true">music_note</span>
+          </button>
+          <button id="audio-expand-btn" type="button" aria-label="Mostrar título de la canción" class="px-2.5 py-2 inline-flex items-center gap-1 font-label text-label-sm uppercase text-eucalyptus hover:text-gold-ink transition-colors duration-state-change cursor-pointer">
+            <span>Tema</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">expand_less</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+    <main class="flex-1 w-full">
+      <!-- =================================================================== -->
+      <!-- SECCIÓN 01 · PORTADA (HERO) — MONOGRAMA ESTÁTICO CON & + SEPARADOR -->
+      <!-- =================================================================== -->
+      <section aria-label="Portada" class="relative bg-ivory w-full py-section-y px-page-x overflow-hidden">
+        <div class="relative z-10 max-w-xl mx-auto flex flex-col items-center text-center py-gutter-lg">
+          <!-- Monograma estático con "¡NOS CASAMOS!", V y G con mayor separación respecto al & -->
+          <div class="monograma-container max-w-[320px] sm:max-w-[350px] mb-gutter-md">
+            <svg class="monograma-estatico-svg" viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="¡Nos casamos! · Monograma V &amp; G">
+              <defs>
+                <path id="arco-superior-hero" d="M 42,150 A 108,108 0 1,1 258,150"></path>
+              </defs>
+              <!-- Texto Superior Curvo: ¡NOS CASAMOS! -->
+              <text class="texto-arco">
+                <textPath href="#arco-superior-hero" startOffset="50%" text-anchor="middle">
+                  ¡NOS CASAMOS!
+                </textPath>
+              </text>
+              <!-- Puntos laterales -->
+              <circle cx="48" cy="150" r="3" fill="#A68B56"></circle>
+              <circle cx="252" cy="150" r="3" fill="#A68B56"></circle>
+              <!-- Iniciales V y G con respiro alrededor del & -->
+              <text x="112" y="177" class="iniciales-hero" text-anchor="middle">V</text>
+              <text x="148" y="168" class="ampersand-hero" text-anchor="middle">&amp;</text>
+              <text x="190" y="177" class="iniciales-hero" text-anchor="middle">G</text>
+            </svg>
+          </div>
+          <!-- Frase de apertura -->
+          <blockquote class="font-quote text-quote-lg text-ink max-w-md text-pretty mb-gutter-lg">
+            Y queremos compartir con vos<br>este momento tan especial
+          </blockquote>
+          <!-- Imagen Separador botánico -->
+          <img src="separador.png""
+      </section>
+      <!-- =================================================================== -->
+      <!-- SECCIÓN 02 · CUENTA REGRESIVA                                       -->
+      <!-- =================================================================== -->
+      <section aria-label="¡Activamos la cuenta regresiva!" class="bg-linen w-full py-section-y px-page-x">
+        <div class="w-full max-w-lg mx-auto flex flex-col items-center text-center gap-6">
+          <h2 class="font-headline text-[30px] leading-[36px] sm:text-[34px] sm:leading-[40px] text-eucalyptus italic text-balance">
+            ¡Activamos la cuenta regresiva!
+          </h2>
+          <div id="countdown" class="flex flex-col items-center">
+            <!-- Bloque principal de días: fuente Cormorant Garamond (como el título), negrita y distancia idéntica entre FALTAN, número y DÍAS -->
+            <div class="flex flex-col items-center gap-3.5">
+              <span class="font-label text-[12px] leading-[12px] tracking-[2.4px] font-semibold text-ink-muted uppercase">
+                FALTAN
+              </span>
+              <span id="cd-days" class="font-headline text-[76px] sm:text-[92px] font-bold tracking-[-0.01em] text-eucalyptus select-none">0</span>
+              <span class="font-label text-[12px] leading-[12px] tracking-[2.4px] font-semibold text-gold-ink uppercase">
+                DÍAS
+              </span>
+            </div>
+            <!-- Detalle sutil y elegante: horas, minutos y segundos debajo, en tono más claro -->
+            <div aria-label="Horas, minutos y segundos restantes" class="mt-6 pt-4 border-t border-outline-gold/50 flex items-center justify-center gap-6 sm:gap-8 text-[#7C8A78]">
+              <div class="flex flex-col items-center gap-1 min-w-[44px]">
+                <span id="cd-hours" class="font-label text-[20px] sm:text-[22px] leading-none font-semibold tracking-wide tabular-nums">00</span>
+                <span class="font-label text-[10px] leading-none tracking-[1.8px] uppercase text-[#8E9B8A]">
+                  Horas
+                </span>
+              </div>
+              <span class="h-5 w-px bg-outline-gold/45" aria-hidden="true"></span>
+              <div class="flex flex-col items-center gap-1 min-w-[44px]">
+                <span id="cd-minutes" class="font-label text-[20px] sm:text-[22px] leading-none font-semibold tracking-wide tabular-nums">00</span>
+                <span class="font-label text-[10px] leading-none tracking-[1.8px] uppercase text-[#8E9B8A]">
+                  Minutos
+                </span>
+              </div>
+              <span class="h-5 w-px bg-outline-gold/45" aria-hidden="true"></span>
+              <div class="flex flex-col items-center gap-1 min-w-[44px]">
+                <span id="cd-seconds" class="font-label text-[20px] sm:text-[22px] leading-none font-semibold tracking-wide tabular-nums">00</span>
+                <span class="font-label text-[10px] leading-none tracking-[1.8px] uppercase text-[#8E9B8A]">
+                  Segundos
+                </span>
+              </div>
+            </div>
+          </div>
+          <p id="cd-arrived" class="hidden font-quote text-quote-lg text-eucalyptus italic text-pretty">
+            ¡Hoy celebramos nuestro gran día!
+          </p>
+        </div>
+      </section>
+      <!-- =================================================================== -->
+      <!-- SECCIÓN 03 · ITINERARIO Y LOCACIONES                                -->
+      <!-- =================================================================== -->
+      <section aria-label="Itinerario y locaciones" class="bg-ivory w-full py-section-y px-page-x">
+        <div class="max-w-xl mx-auto flex flex-col items-center text-center gap-gutter-lg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIzT8755hc3Q88aUC6Ra2ZvJwYuT159PwtS59NwzPxWtzzktWpEGbZMpI1gdDJUf14XVvnk7n7eKUOvNM6emESsGVLjg6mWHBKFfs-ph-sYJYbeDWeGp1zU_4WTM8m_SvXtugQBfXvQBsIxiON10KA_Utfv1XdJZ7JkyuFvMZLDGdQWtbUhUxqhooMZ_jX9QWW3Nz0sqXQvbj4ko6b86lEYpOLg5i-rKJ36VhX_TZagiJ47yEnhZOx-dI" alt aria-hidden="true" class="pointer-events-none select-none w-36 opacity-80">
+          <div class="flex flex-col items-center gap-gutter-sm">
+            <p class="font-label text-label-eyebrow text-gold-ink uppercase">
+              Itinerario
+            </p>
+            <h2 class="font-headline text-[32px] leading-[38px] sm:text-headline-lg text-eucalyptus text-balance">
+              Nuestro Día
+            </h2>
+            <p class="font-quote text-quote-lg text-ink italic max-w-md text-pretty">
+              “Acompañanos paso a paso en este día tan especial.”
+            </p>
+          </div>
+          <div class="grid grid-cols-1 gap-gutter-md w-full max-w-md mx-auto">
+            <article class="bg-card text-on-card border border-outline-gold p-gutter-lg rounded-none w-full flex flex-col items-center text-center gap-gutter-md">
+              <img src="ceremonia-iglesia.png" alt="Ilustración de ceremonia religiosa" class="h-16 w-auto object-contain mx-auto">
+              <header class="flex flex-col items-center gap-gutter-xs">
+                <p class="font-label text-label-eyebrow text-gold-ink uppercase">
+                  17:30 hs · Ceremonia religiosa
+                </p>
+                <h3 class="font-title text-title-md text-eucalyptus text-balance">
+                  Parroquia Nuestra Señora de los Dolores
+                </h3>
+              </header>
+              <footer>
+                <a href="https://maps.app.goo.gl/znh8dBLiHZZtZGcQ9?g_st=iw" target="_blank" rel="noopener noreferrer" class="min-h-[36px] inline-flex items-center justify-center bg-primary text-on-primary px-4 py-1.5 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-2 focus-visible:outline-gold focus-visible:outline-offset-2">
+                  <span class="font-label text-[11px] leading-[16px] tracking-[1.4px] font-semibold">CÓMO LLEGAR</span>
+                </a>
+              </footer>
+            </article>
+            <article class="bg-card text-on-card border border-outline-gold p-gutter-lg rounded-none w-full flex flex-col items-center text-center gap-gutter-md">
+              <img src="recepcion.png" alt="Ilustración de recepción" class="h-16 w-auto object-contain mx-auto">
+              <header class="flex flex-col items-center gap-gutter-xs">
+                <p class="font-label text-label-eyebrow text-gold-ink uppercase">
+                  19:30 hs · Recepción
+                </p>
+                <h3 class="font-title text-title-md text-eucalyptus text-balance">
+                  Salón Palatium Magnus
+                </h3>
+              </header>
+              <footer>
+                <a href="https://maps.app.goo.gl/ceLS3K8zEx56kCvi7?g_st=iw" target="_blank" rel="noopener noreferrer" class="min-h-[36px] inline-flex items-center justify-center bg-primary text-on-primary px-4 py-1.5 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-2 focus-visible:outline-gold focus-visible:outline-offset-2">
+                  <span class="font-label text-[11px] leading-[16px] tracking-[1.4px] font-semibold">CÓMO LLEGAR</span>
+                </a>
+              </footer>
+            </article>
+            <article class="bg-card text-on-card border border-outline-gold p-gutter-lg rounded-none w-full flex flex-col items-center text-center gap-gutter-sm">
+              <img src="ceremonia-civil.png" alt="Ilustración de ceremonia civil" class="h-16 w-auto object-contain mx-auto">
+              <header class="flex flex-col items-center gap-gutter-xs">
+                <p class="font-label text-label-eyebrow text-gold-ink uppercase">
+                  20:30 hs · Ceremonia civil
+                </p>
+                <h3 class="font-title text-title-md text-eucalyptus text-balance">
+                  Salón Palatium Magnus
+                </h3>
+              </header>
+            </article>
+            <article class="bg-card text-on-card border border-outline-gold p-gutter-lg rounded-none w-full flex flex-col items-center text-center gap-gutter-sm">
+              <img src="baile.png" alt="Ilustración de inicio del baile" class="h-16 w-auto object-contain mx-auto">
+              <header class="flex flex-col items-center gap-gutter-xs">
+                <p class="font-label text-label-eyebrow text-gold-ink uppercase">
+                  00:00 hs · Baile
+                </p>
+                <h3 class="font-title text-title-md text-eucalyptus text-balance">
+                  Inicio del Baile
+                </h3>
+              </header>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- =================================================================== -->
+      <!-- SECCIÓN 04 · DRESS CODE Y MÚSICA (PLAYLIST SPOTIFY)               -->
+      <!-- =================================================================== -->
+      <section aria-label="Dress Code y Música" class="bg-eucalyptus text-on-eucalyptus w-full py-section-y px-page-x">
+        <div class="max-w-xl mx-auto flex flex-col items-center text-center gap-gutter-xl">
+          <div class="flex flex-col items-center gap-gutter-md">
+            <div class="flex items-center justify-center gap-gutter-md">
+              <img src="dresscode-1.png" alt="Vestido formal de gala" class="h-20 w-auto object-contain">
+              <img src="dresscode-2.png" alt="Traje formal de gala" class="h-20 w-auto object-contain">
+            </div>
+            <p class="font-label text-label-eyebrow text-on-eucalyptus uppercase">
+              Dress Code
+            </p>
+            <h2 class="font-headline text-[32px] leading-[38px] sm:text-headline-md text-on-eucalyptus text-balance">
+              Formal - Elegante
+            </h2>
+            <p class="font-quote text-quote-lg text-on-eucalyptus italic max-w-md text-pretty">
+              “Un día especial merece un detalle en cada elección.”
+            </p>
+          </div>
+          <div class="w-32 border-t border-champagne" aria-hidden="true"></div>
+          <div class="flex flex-col items-center gap-gutter-md w-full max-w-md">
+            <img src="musica.png" alt="Ilustración de música para la fiesta" class="h-20 w-auto object-contain mx-auto">
+            <p class="font-label text-label-eyebrow text-on-eucalyptus uppercase">
+              Música para la fiesta
+            </p>
+            <p class="font-quote text-quote-lg text-on-eucalyptus italic text-pretty">
+              “Sumá el tema que creas que va a hacer vibrar la noche en nuestra playlist colaborativa.”
+            </p>
+            <a href="" target="_blank" rel="noopener noreferrer" class="mt-1 min-h-[46px] w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm bg-ivory text-eucalyptus px-gutter-xl py-3 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-linen focus-visible:outline-2 focus-visible:outline-champagne focus-visible:outline-offset-2">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">queue_music</span>
+              <span class="font-label text-label-lg">Abrir playlist en Spotify</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- =================================================================== -->
+      <!-- SECCIÓN 05 · CONFIRMACIÓN DE ASISTENCIA (RSVP)                      -->
+      <!-- =================================================================== -->
+      <section aria-label="Confirmación de asistencia" class="bg-ivory w-full py-section-y px-page-x">
+    <div class="max-w-xl mx-auto flex flex-col items-center text-center gap-gutter-sm">
+      <img src="sobre-cerrado.png" alt="Sobre de invitación cerrado" class="h-16 w-auto object-contain mx-auto mix-blend-multiply" data-stitch-original-src="1ef0cb2db8c950d9===../images/sobre_cerrado.jpg">
+
+      <h2 class="font-headline text-[34px] leading-[40px] sm:text-headline-lg text-eucalyptus text-balance">
+        Confirmá tu Asistencia
+      </h2>
+
+      <p class="font-quote text-quote-lg text-ink italic max-w-md text-pretty">
+        “Nos encantaría contar con vos. Confirmá tu asistencia antes del 13 de febrero.”
+      </p>
+
+      <div class="w-full bg-white border border-border-soft shadow-[0_2px_18px_rgba(46,48,44,0.05)] p-7 sm:p-10 text-left mt-4">
+        <form id="rsvp-form" class="flex flex-col gap-6" novalidate>
+          <div class="flex flex-col gap-2">
+            <label for="rsvp-nombre" class="font-label text-label-sm uppercase text-eucalyptus">
+              Nombre y Apellido <span aria-hidden="true">*</span>
+            </label>
+            <input id="rsvp-nombre" name="nombre" type="text" required autocomplete="name" placeholder="Ingresá tu nombre completo" class="w-full bg-ivory/60 border border-border-soft rounded-none px-4 py-3 font-body text-[14px] text-ink placeholder:text-ink/45 focus:bg-white focus:border-eucalyptus focus:ring-0 focus:outline-none transition-colors duration-state-change ease-state-change">
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <label for="rsvp-asistencia" class="font-label text-label-sm uppercase text-eucalyptus">
+              ¿Confirmás asistencia?
+            </label>
+            <select id="rsvp-asistencia" name="asistencia" class="w-full bg-ivory/60 border border-border-soft rounded-none px-4 py-3 font-body text-[14px] text-ink focus:bg-white focus:border-eucalyptus focus:ring-0 focus:outline-none transition-colors duration-state-change ease-state-change cursor-pointer">
+              <option value="Sí, ahí estaré para celebrar">Sí, ahí estaré para celebrar</option>
+              <option value="No podré asistir">No podré asistir</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <label for="rsvp-restricciones" class="font-label text-label-sm uppercase text-eucalyptus">
+              Restricciones alimentarias
+            </label>
+            <input id="rsvp-restricciones" name="restricciones" type="text" placeholder="Vegetariano, vegano, celíaco, ninguna..." class="w-full bg-ivory/60 border border-border-soft rounded-none px-4 py-3 font-body text-[14px] text-ink placeholder:text-ink/45 focus:bg-white focus:border-eucalyptus focus:ring-0 focus:outline-none transition-colors duration-state-change ease-state-change">
+          </div>
+
+          <p id="rsvp-error" class="hidden font-body text-[13px] text-red-700" role="alert">
+            Por favor, ingresá tu nombre y apellido para confirmar.
+          </p>
+
+          <button id="rsvp-submit" type="submit" class="mt-1 w-full min-h-[48px] inline-flex items-center justify-center bg-primary text-on-primary px-gutter-xl py-3 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-2 focus-visible:outline-gold focus-visible:outline-offset-2 cursor-pointer disabled:opacity-60 disabled:cursor-wait">
+            <span id="rsvp-submit-label" class="font-label text-label-lg">ENVIAR CONFIRMACIÓN</span>
+          </button>
+        </form>
+
+        <div id="rsvp-success" class="hidden flex-col items-center text-center gap-3 py-6">
+          <p class="font-headline text-[28px] leading-[34px] text-eucalyptus">
+            ¡Gracias por confirmar!
+          </p>
+          <p id="rsvp-success-detail" class="font-quote text-quote-lg text-ink italic max-w-sm text-pretty"></p>
+          <button id="rsvp-reset" type="button" class="mt-3 font-label text-label-sm uppercase text-eucalyptus underline underline-offset-4 hover:text-secondary cursor-pointer">
+            Enviar otra respuesta
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzgBTn1R2JDrV6N--uvGgBKV84JLSVx-sgb2fefD40QONGS9_vRM0K8k4GgkvXZTeeo/exec';
+      const form = document.getElementById('rsvp-form');
+      const nombreInput = document.getElementById('rsvp-nombre');
+      const asistenciaSelect = document.getElementById('rsvp-asistencia');
+      const restriccionesInput = document.getElementById('rsvp-restricciones');
+      const errorEl = document.getElementById('rsvp-error');
+      const submitBtn = document.getElementById('rsvp-submit');
+      const submitLabel = document.getElementById('rsvp-submit-label');
+      const successBox = document.getElementById('rsvp-success');
+      const successDetail = document.getElementById('rsvp-success-detail');
+      const resetBtn = document.getElementById('rsvp-reset');
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const nombre = nombreInput.value.trim();
+        if (!nombre) {
+          errorEl.classList.remove('hidden');
+          nombreInput.focus();
+          return;
+        }
+        errorEl.classList.add('hidden');
+        submitBtn.disabled = true;
+        submitLabel.textContent = 'ENVIANDO...';
+
+        const payload = new URLSearchParams({
+          nombre: nombre,
+          asistencia: asistenciaSelect.value,
+          restricciones: restriccionesInput.value.trim() || 'Ninguna',
+        });
+
+        try {
+          await fetch(SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            body: payload,
+          });
+        } catch (_) {
+          // Google Apps Script no-cors responses are opaque; proceed with confirmation UI.
+        }
+
+        successDetail.textContent =
+          asistenciaSelect.value.startsWith('Sí')
+            ? `Registramos tu confirmación, ${nombre}. ¡Qué alegría compartir este día con vos!`
+            : `Registramos tu respuesta, ${nombre}. Te vamos a extrañar y te mandamos un abrazo grande.`;
+
+        form.classList.add('hidden');
+        successBox.classList.remove('hidden');
+        successBox.classList.add('flex');
+        submitBtn.disabled = false;
+        submitLabel.textContent = 'ENVIAR CONFIRMACIÓN';
+      });
+
+      resetBtn.addEventListener('click', function () {
+        form.reset();
+        successBox.classList.add('hidden');
+        successBox.classList.remove('flex');
+        form.classList.remove('hidden');
+      });
+    })();
+  </script>
+      <!-- =================================================================== -->
+      <!-- SECCIÓN 06 · REGALOS / DATOS BANCARIOS                              -->
+      <!-- =================================================================== -->
+      <section aria-label="Regalos y datos bancarios" class="bg-linen w-full py-section-y px-page-x">
+        <div class="max-w-xl mx-auto flex flex-col items-center text-center gap-gutter-lg">
+          <div class="flex flex-col items-center gap-gutter-sm">
+            <img src="regalo.png" alt="Caja de regalo con lazo dorado y eucalipto" class="h-20 w-auto object-contain mx-auto">
+            <p class="font-label text-label-eyebrow text-gold-ink uppercase">
+              Regalos
+            </p>
+            <p class="font-quote text-quote-lg text-ink italic max-w-md text-pretty">
+              “Lo más importante es compartir este día; si deseás acompañarnos con un regalo, te dejamos estas opciones.”
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md w-full items-start">
+            <!-- Cuenta en Pesos -->
+            <article class="bg-card border border-dashed border-gold p-gutter-lg rounded-none flex flex-col items-center text-center gap-gutter-md min-w-0">
+              <div class="flex flex-col items-center gap-3 w-full">
+                <h3 class="font-title text-title-md text-eucalyptus">
+                  Cuenta en Pesos
+                </h3>
+                <button type="button" aria-expanded="false" aria-controls="bank-details-ars" class="bank-toggle-btn min-h-[38px] inline-flex items-center justify-center gap-1.5 bg-ivory text-eucalyptus border border-outline-gold px-4 py-1.5 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-linen cursor-pointer focus-visible:outline-2 focus-visible:outline-gold">
+                  <span class="font-label text-[11px] leading-[16px] tracking-[1.4px] font-semibold bank-toggle-label">Ver datos</span>
+                  <span class="material-symbols-outlined text-[16px] transition-transform duration-200 bank-toggle-icon" aria-hidden="true">expand_more</span>
+                </button>
+              </div>
+              <div id="bank-details-ars" class="hidden flex-col items-center gap-gutter-md w-full pt-2 border-t border-outline-gold/50 min-w-0">
+                <div class="flex flex-col items-center gap-2 w-full min-w-0">
+                  <p class="font-body text-body-md text-ink break-words w-full">
+                    <span class="font-semibold text-eucalyptus">N°:</span> 240-332473/2
+                  </p>
+                  <div class="w-full pt-1">
+                    <span class="block font-label text-label-sm uppercase text-gold-ink">CBU</span>
+                    <p class="font-mono text-mono-md text-ink font-semibold break-all select-all">
+                      0170240040000033247324
+                    </p>
+                  </div>
+                  <div class="w-full pt-1">
+                    <span class="block font-label text-label-sm uppercase text-gold-ink">Alias</span>
+                    <p class="font-mono text-mono-md text-ink font-semibold break-all select-all">
+                      GyV.boda
+                    </p>
+                  </div>
+                  <p class="font-body text-body-md text-ink break-words w-full pt-1">
+                    <span class="font-semibold text-eucalyptus">Titular:</span> Gallardo Pangaro Gaston Nicolas
+                  </p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-2 w-full">
+                  <button type="button" data-copy-text="0170240040000033247324" class="copy-btn flex-1 min-h-[42px] inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary border border-primary px-3 py-2 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-secondary cursor-pointer focus-visible:outline-2 focus-visible:outline-gold">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+                    <span class="font-label text-[12px] tracking-[1.4px] font-bold copy-label">Copiar CBU</span>
+                  </button>
+                  <button type="button" data-copy-text="GyV.boda" class="copy-btn flex-1 min-h-[42px] inline-flex items-center justify-center gap-gutter-xs bg-card text-eucalyptus border border-eucalyptus px-3 py-2 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-linen cursor-pointer focus-visible:outline-2 focus-visible:outline-gold">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+                    <span class="font-label text-[12px] tracking-[1.4px] font-bold copy-label">Copiar Alias</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <!-- Cuenta en Dólar -->
+            <article class="bg-card border border-dashed border-gold p-gutter-lg rounded-none flex flex-col items-center text-center gap-gutter-md min-w-0">
+              <div class="flex flex-col items-center gap-3 w-full">
+                <h3 class="font-title text-title-md text-eucalyptus">
+                  Cuenta en Dólar
+                </h3>
+                <button type="button" aria-expanded="false" aria-controls="bank-details-usd" class="bank-toggle-btn min-h-[38px] inline-flex items-center justify-center gap-1.5 bg-ivory text-eucalyptus border border-outline-gold px-4 py-1.5 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-linen cursor-pointer focus-visible:outline-2 focus-visible:outline-gold">
+                  <span class="font-label text-[11px] leading-[16px] tracking-[1.4px] font-semibold bank-toggle-label">Ver datos</span>
+                  <span class="material-symbols-outlined text-[16px] transition-transform duration-200 bank-toggle-icon" aria-hidden="true">expand_more</span>
+                </button>
+              </div>
+              <div id="bank-details-usd" class="hidden flex-col items-center gap-gutter-md w-full pt-2 border-t border-outline-gold/50 min-w-0">
+                <div class="flex flex-col items-center gap-2 w-full min-w-0">
+                  <p class="font-body text-body-md text-ink break-words w-full">
+                    <span class="font-semibold text-eucalyptus">N°:</span> 85-319684/4
+                  </p>
+                  <div class="w-full pt-1">
+                    <span class="block font-label text-label-sm uppercase text-gold-ink">CBU</span>
+                    <p class="font-mono text-mono-md text-ink font-semibold break-all select-all">
+                      0170085544000031968447
+                    </p>
+                  </div>
+                  <div class="w-full pt-1">
+                    <span class="block font-label text-label-sm uppercase text-gold-ink">Alias</span>
+                    <p class="font-mono text-mono-md text-ink font-semibold break-all select-all">
+                      GyV.boda.usd
+                    </p>
+                  </div>
+                  <p class="font-body text-body-md text-ink break-words w-full pt-1">
+                    <span class="font-semibold text-eucalyptus">Titular:</span> Gallardo Pangaro Gaston Nicolas
+                  </p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-2 w-full">
+                  <button type="button" data-copy-text="0170085544000031968447" class="copy-btn flex-1 min-h-[42px] inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary border border-primary px-3 py-2 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-secondary cursor-pointer focus-visible:outline-2 focus-visible:outline-gold">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+                    <span class="font-label text-[12px] tracking-[1.4px] font-bold copy-label">Copiar CBU</span>
+                  </button>
+                  <button type="button" data-copy-text="GyV.boda.usd" class="copy-btn flex-1 min-h-[42px] inline-flex items-center justify-center gap-gutter-xs bg-card text-eucalyptus border border-eucalyptus px-3 py-2 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-linen cursor-pointer focus-visible:outline-2 focus-visible:outline-gold">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+                    <span class="font-label text-[12px] tracking-[1.4px] font-bold copy-label">Copiar Alias</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- =================================================================== -->
+      <!-- SECCIÓN 07 · ÁLBUM DE FOTOS COLABORATIVO / QR                       -->
+      <!-- =================================================================== -->
+      <!-- =================================================================== -->
+      <!-- SECCIÓN 07 · ÁLBUM DE FOTOS COLABORATIVO / QR                       -->
+      <!-- =================================================================== -->
+      <section aria-label="Compartí tus Fotos" class="bg-ivory w-full py-section-y px-page-x">
+        <div class="max-w-xl mx-auto flex flex-col items-center text-center gap-gutter-lg">
+          <div class="flex flex-col items-center gap-gutter-sm">
+            <img src="fotos.png" alt="Ilustración de fotografías" class="h-20 w-auto object-contain mx-auto">
+            <h2 class="font-headline text-[32px] leading-[38px] sm:text-headline-lg text-eucalyptus text-balance">
+              Compartí tus Fotos
+            </h2>
+            <p class="font-quote text-quote-lg text-ink italic max-w-md text-pretty">
+              “Capturá los momentos que vivamos juntos y subilos acá.”
+            </p>
+          </div>
+          <article class="bg-card border border-outline-gold p-gutter-lg sm:p-gutter-xl rounded-none w-full max-w-md flex flex-col items-center gap-gutter-lg">
+            <div class="w-44 h-44 border border-dashed border-gold bg-ivory flex items-center justify-center p-3">
+              <img src="./qr-fotos-drive.png" alt="Código QR para subir fotos a Google Drive" class="w-full h-full object-contain">
+            </div>
+            <a href="https://drive.google.com/drive/folders/1DRj9GzOsI1Fc3qbKImwUnfF7XcefUmSc?usp=sharing" target="_blank" rel="noopener noreferrer" class="min-h-[46px] w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-3 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-2 focus-visible:outline-gold focus-visible:outline-offset-2">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">cloud_upload</span>
+              <span class="font-label text-label-lg">Subir fotos a Google Drive</span>
+            </a>
+            <span class="font-label text-label-sm text-ink-muted">
+              Escaneá el QR o tocá el botón para abrir el álbum compartido
+            </span>
+          </article>
+        </div>
+      </section>
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 08 · CIERRE FINAL & CRÉDITO                                   -->
+    <!-- ===================================================================== -->
+    <footer aria-label="Cierre y crédito" class="bg-linen w-full py-section-y px-page-x border-t border-outline-gold">
+      <div class="max-w-xl mx-auto flex flex-col items-center text-center gap-gutter-lg">
+        <img src="ramo.png" alt aria-hidden="true" class="pointer-events-none select-none w-36 opacity-85">
+        <p class="font-label text-label-eyebrow text-ink uppercase">
+          NOS VEMOS EN LA PISTA
+        </p>
+        <p class="font-headline text-headline-lg text-eucalyptus">
+          Vicky <span class="text-[#A68B56]">&amp;</span> Gaston
+        </p>
+        <div class="mt-16 pt-6 border-t border-outline-gold/30 w-full max-w-xs">
+          <a href="https://wa.me/5492617694594" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[32px] font-label text-[10px] tracking-[0.16em] uppercase text-ink-muted/45 hover:text-ink-muted/80 transition-colors duration-state-change underline-offset-4 hover:underline">
+            Creado by Luquets 2027 - Contacto
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script>
+    (() => {
+      const bgMusic = document.getElementById("bg-music");
+      const expandedView = document.getElementById("audio-expanded-view");
+      const compactView = document.getElementById("audio-compact-view");
+      const playPauseExpanded = document.getElementById("audio-play-pause-expanded");
+      const playPauseCompact = document.getElementById("audio-play-pause-compact");
+      const iconExpanded = document.getElementById("audio-icon-expanded");
+      const iconCompact = document.getElementById("audio-icon-compact");
+      const collapseBtn = document.getElementById("audio-collapse-btn");
+      const expandBtn = document.getElementById("audio-expand-btn");
+      const infoToggle = document.getElementById("audio-info-toggle");
+      let collapseTimer = null;
+      function syncAudioIcons() {
+        const isPlaying = !!(bgMusic && !bgMusic.paused);
+        if (iconExpanded) {
+          iconExpanded.textContent = isPlaying ? "pause" : "play_arrow";
+        }
+        if (iconCompact) {
+          iconCompact.textContent = isPlaying ? "pause" : "play_arrow";
+        }
+      }
+      function setCompactMode(compact) {
+        if (!expandedView || !compactView) return;
+        if (compact) {
+          expandedView.classList.add("hidden");
+          compactView.classList.remove("hidden");
+        } else {
+          compactView.classList.add("hidden");
+          expandedView.classList.remove("hidden");
+        }
+      }
+      function scheduleAutoCollapse(delayMs = 4500) {
+        if (collapseTimer) clearTimeout(collapseTimer);
+        collapseTimer = setTimeout(() => {
+          setCompactMode(true);
+        }, delayMs);
+      }
+      function togglePlayPause() {
+        if (!bgMusic) return;
+        if (bgMusic.paused) {
+          bgMusic.play().then(syncAudioIcons).catch(() => syncAudioIcons());
+        } else {
+          bgMusic.pause();
+          syncAudioIcons();
+        }
+      }
+      if (playPauseExpanded) {
+        playPauseExpanded.addEventListener("click", (e) => {
+          e.stopPropagation();
+          togglePlayPause();
+        });
+      }
+      if (playPauseCompact) {
+        playPauseCompact.addEventListener("click", (e) => {
+          e.stopPropagation();
+          togglePlayPause();
+        });
+      }
+      if (collapseBtn) {
+        collapseBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (collapseTimer) clearTimeout(collapseTimer);
+          setCompactMode(true);
+        });
+      }
+      if (expandBtn) {
+        expandBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          setCompactMode(false);
+          scheduleAutoCollapse(5000);
+        });
+      }
+      if (infoToggle) {
+        infoToggle.addEventListener("click", () => {
+          if (collapseTimer) clearTimeout(collapseTimer);
+          setCompactMode(true);
+        });
+      }
+      if (bgMusic) {
+        bgMusic.addEventListener("play", syncAudioIcons);
+        bgMusic.addEventListener("pause", syncAudioIcons);
+      }
+      // 0. Ingreso desde la pantalla del monograma animado + reproducción automática de audio local
+      function startBackgroundMusic() {
+        if (!bgMusic) return;
+        bgMusic.muted = false;
+        bgMusic.volume = 1;
+        const playPromise = bgMusic.play();
+        if (playPromise && typeof playPromise.then === "function") {
+          playPromise.then(syncAudioIcons).catch(() => {
+            syncAudioIcons();
+            const resumeOnFirstInteraction = () => {
+              if (bgMusic.paused) {
+                bgMusic.play().then(syncAudioIcons).catch(() => syncAudioIcons());
+              }
+            };
+            document.addEventListener("pointerdown", resumeOnFirstInteraction, { once: true });
+            document.addEventListener("touchstart", resumeOnFirstInteraction, { once: true });
+          });
+        } else {
+          syncAudioIcons();
+        }
+      }
+      const portadaAnimada = document.getElementById("portada-ingreso-animado");
+      const btnIngresar = document.getElementById("btn-ingresar-invitacion");
+      if (portadaAnimada && btnIngresar) {
+        let ingresando = false;
+        btnIngresar.addEventListener("click", () => {
+          if (ingresando) return;
+          ingresando = true;
+          startBackgroundMusic();
+          setCompactMode(false);
+          scheduleAutoCollapse(4500);
+          portadaAnimada.classList.add("opacity-0", "-translate-y-6", "pointer-events-none");
+          document.body.classList.remove("overflow-hidden");
+          setTimeout(() => {
+            portadaAnimada.remove();
+          }, 750);
+        });
+      } else {
+        document.body.classList.remove("overflow-hidden");
+        setCompactMode(true);
+        startBackgroundMusic();
+      }
+      // 1. Cuenta regresiva: 13 de marzo de 2027 a las 17:30 hs (Mendoza, Argentina UTC-3)
+      const TARGET_DATE = new Date("2027-03-13T17:30:00-03:00").getTime();
+      const daysEl = document.getElementById("cd-days");
+      const hoursEl = document.getElementById("cd-hours");
+      const minutesEl = document.getElementById("cd-minutes");
+      const secondsEl = document.getElementById("cd-seconds");
+      const countdownEl = document.getElementById("countdown");
+      const arrivedEl = document.getElementById("cd-arrived");
+      let timer = null;
+      function pad(n) {
+        return String(n).padStart(2, "0");
+      }
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = TARGET_DATE - now;
+        if (diff <= 0) {
+          if (daysEl) daysEl.textContent = "0";
+          if (hoursEl) hoursEl.textContent = "00";
+          if (minutesEl) minutesEl.textContent = "00";
+          if (secondsEl) secondsEl.textContent = "00";
+          if (countdownEl) countdownEl.classList.add("hidden");
+          if (arrivedEl) arrivedEl.classList.remove("hidden");
+          if (timer) clearInterval(timer);
+          return;
+        }
+        const totalSeconds = Math.floor(diff / 1000);
+        const days = Math.floor(totalSeconds / 86400);
+        const hours = Math.floor((totalSeconds % 86400) / 3600);
+        const minutes = Math.floor((totalSeconds % 3600) / 60);
+        const seconds = totalSeconds % 60;
+        if (daysEl) daysEl.textContent = String(days);
+        if (hoursEl) hoursEl.textContent = pad(hours);
+        if (minutesEl) minutesEl.textContent = pad(minutes);
+        if (secondsEl) secondsEl.textContent = pad(seconds);
+      }
+      updateCountdown();
+      timer = setInterval(updateCountdown, 1000);
+    })();
+    (function () {
+      // 2. Desplegable de datos bancarios (Cuenta en Pesos / Cuenta en Dólar)
+      var toggleButtons = document.querySelectorAll('.bank-toggle-btn');
+      toggleButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetId = btn.getAttribute('aria-controls');
+          var panel = targetId ? document.getElementById(targetId) : null;
+          if (!panel) return;
+          var isExpanded = btn.getAttribute('aria-expanded') === 'true';
+          var nextExpanded = !isExpanded;
+          btn.setAttribute('aria-expanded', String(nextExpanded));
+          if (nextExpanded) {
+            panel.classList.remove('hidden');
+            panel.classList.add('flex');
+          } else {
+            panel.classList.add('hidden');
+            panel.classList.remove('flex');
+          }
+          var label = btn.querySelector('.bank-toggle-label');
+          if (label) {
+            label.textContent = nextExpanded ? 'Ocultar datos' : 'Ver datos';
+          }
+          var icon = btn.querySelector('.bank-toggle-icon');
+          if (icon) {
+            icon.classList.toggle('rotate-180', nextExpanded);
+          }
+        });
+      });
+
+      // 3. Botones de copiado en 1 clic (Regalos / CBU y Alias)
+      var copyButtons = document.querySelectorAll('.copy-btn');
+      copyButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var textToCopy = btn.getAttribute('data-copy-text') || '';
+          var label = btn.querySelector('.copy-label');
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(textToCopy).catch(function () {});
+          }
+          if (label) {
+            var original = label.textContent;
+            label.textContent = '¡Copiado!';
+            setTimeout(function () {
+              label.textContent = original;
+            }, 2000);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
